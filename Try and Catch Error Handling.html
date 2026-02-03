@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Try and Catch Error Handling</title>
+</head>
+
+<body>
+
+    <h2>Try and Catch Error Handling Example</h2>
+    <p id="output"></p>
+
+    <script>
+        try {
+            // Creating an error (variable not defined)
+            let result = number + 10;
+
+            document.getElementById("output").innerHTML = result;
+        }
+        catch (error) {
+            // Displaying error message
+            document.getElementById("output").innerHTML =
+                "Error Message: " + error.message;
+        }
+    </script>
+
+</body>
+
+</html>
